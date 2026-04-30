@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+.next/
+dist/
+out/
+
+# Environment files (secrets)
+.env
+.env.local
+.env.*.local
+
+# Database
+*.sqlite
+*.sqlite3
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project-specific sensitive
+acessos
+*_ACCESS*.txt
+*_SECRET*.txt
+_to_delete/
+.squidy/
+data/
+
+# Laravel
+bootstrap/cache/
+storage/
+
+# Build info
+*.tsbuildinfo
+
+# Coverage
+coverage/
+
+# Runtime files
+diario/
+doc/
